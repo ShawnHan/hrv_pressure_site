@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>过载 — 看懂身体的紧绷与恢复 | Apple Watch 身体负荷与爱宠表盘</title>
+  <meta name="description" content="「过载」读取 Apple Watch 原始心跳序列逐拍计算 HRV（RMSSD），对照你近 30 天的平时范围评估身体负荷；运动后自动保护不误报，还能将自家宠物照片本地离线抠图放上表盘。">
+  <meta name="theme-color" content="#dff1fb">
+  <link rel="icon" type="image/png" href="assets/app_icon.png">
+  <link rel="apple-touch-icon" href="assets/app_icon.png">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+  <!-- Section 1: Minimal Header + Glacier Light-Blue Hero -->
+  <div class="hero-band">
+    <header class="site-header">
+      <a class="brand-link" href="index.html" aria-label="过载 首页">
+        <img src="assets/app_icon.png" alt="过载 App 图标" width="34" height="34">
+        <span>过载</span>
+      </a>
+      <nav class="header-nav" aria-label="顶部操作">
+        <a class="dl-pill" href="#download">立即下载</a>
+      </nav>
+    </header>
+
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="eye-pill"><i></i>身体负荷 · 爱宠表盘</span>
+          <h1>看懂身体的<em>紧绷与恢复</em></h1>
+          <p class="lead">读取 Apple Watch 原始心跳序列，用逐拍 HRV（RMSSD）和你自己的 30 天平时范围对话。运动后自动保护不乱报警，还能把自家毛孩子放上每天抬腕就见的表盘。</p>
+          <div class="hero-dl">
+            <a class="store-badge-img" href="https://apps.apple.com/" target="_blank" rel="noopener noreferrer" aria-label="在 App Store 下载「过载」">
+              <img src="assets/app_store_badge.png" alt="App Store 下载" width="120" height="44">
+            </a>
+            <div class="dl-note">
+              适用于 iPhone（iOS 18.0+）· 需配合 Apple Watch（watchOS 10.6+）<br>
+              反映身体自主神经负荷，仅供日常健康参考，不用于医疗诊断
+            </div>
+          </div>
+        </div>
+
+        <!-- Upright iPhone Real-UI Preview ("今日" Page) -->
+        <div class="hero-phone-wrap">
+          <div class="hphone">
+            <div class="hp-scr-photo">
+              <img src="assets/hero_today_screen.png" alt="「过载」iPhone 今日页面实机截图" width="470" height="1024">
+              <div class="hp-dynamic-island" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- Section 2: Dual Core Pillars -->
+    <section class="sec-white" aria-labelledby="sec-pillars">
+      <div class="wrap">
+        <div class="sec-hd">
+          <span class="eyebrow">核心理念</span>
+          <h2 id="sec-pillars">负荷看清底细，抬腕看见温度</h2>
+          <p>把枯燥难懂的心率变异性，变成有据可查的身体刻度与每天抬腕就见的陪伴。</p>
+        </div>
+
+        <div class="pillars2">
+          <article class="p-box ice">
+            <div class="p-ico" aria-hidden="true">∿</div>
+            <h3>身体负荷与恢复追踪</h3>
+            <p>直接读取 Apple Watch 心跳序列逐拍自算 RMSSD，对照你近 30 天的稳健基线给出 0–100 负荷分，清晰区分昼夜恢复基线与长期身体规律。</p>
+            <div class="p-chips">
+              <span>逐拍 RMSSD</span>
+              <span>30 天个人基线</span>
+              <span>全天双曲线</span>
+              <span>身体规律</span>
+              <span>7 / 30 / 90 天</span>
+            </div>
+          </article>
+
+          <article class="p-box mint">
+            <div class="p-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="7.5" cy="8.5" r="2"/><circle cx="12" cy="6.5" r="2"/><circle cx="16.5" cy="8.5" r="2"/><path d="M12 11.5c-3.1 0-5.5 2.2-5.5 4.7 0 1.6 1.2 2.8 2.8 2.8 1 0 1.8-.4 2.7-.4s1.7.4 2.7.4c1.6 0 2.8-1.2 2.8-2.8 0-2.5-2.4-4.7-5.5-4.7z"/></svg>
+            </div>
+            <h3>爱宠表盘与轻柔恢复</h3>
+            <p>从相册选一张照片在 iPhone 本地离线抠出爱宠主体，匹配松弛、平稳、偏紧、过载四色状态环；运动后自动保护，紧绷时轻柔引导 1 分钟慢呼吸。</p>
+            <div class="p-chips">
+              <span>本地离线抠图</span>
+              <span>四色状态环</span>
+              <span>运动恢复保护</span>
+              <span>1 分钟呼吸</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Methodology & Differentiation (01-04) -->
+    <section class="sec-sage" aria-labelledby="sec-why">
+      <div class="wrap">
+        <div class="sec-hd">
+          <span class="eyebrow">为什么做「过载」</span>
+          <h2 id="sec-why">Apple Watch 给你心跳，<br>我们替你读懂松紧</h2>
+        </div>
+
+        <div class="why4">
+          <article class="w-box">
+            <span class="w-num">01</span>
+            <h3>透明可验，拒绝黑盒分数</h3>
+            <p>只看逐拍 HRV 与你平时范围的偏差，静息心率不掺入打分；点开任意分数即可看清三步换算过程，以及与苹果「健康」SDNN 的算法差异。</p>
+          </article>
+
+          <article class="w-box">
+            <span class="w-num">02</span>
+            <h3>运动后自动保护，不乱报过载</h3>
+            <p>自动识别跑步、游泳及训练后 30–120 分钟恢复缓冲期，单独标为「运动恢复中」，不打高分、不发提醒，更不拉低爱运动者的静态基线。</p>
+          </article>
+
+          <article class="w-box">
+            <span class="w-num">03</span>
+            <h3>只和自己比，历史分数不改写</h3>
+            <p>HRV 天生因人而异，应用只拿你自己的近 30 天平时范围做标尺；每条读数按当天基线定分后固定保存，隔月回看也不会回头篡改历史。</p>
+          </article>
+
+          <article class="w-box">
+            <span class="w-num">04</span>
+            <h3>长期趋势与规律自动浮现</h3>
+            <p>带 50 基线分界线的每日压力分布与昼夜恢复基线走向，在本地自动统计工作日与周末（分数 + HRV 毫秒对照）、少睡次日与运动次日表现。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4 & Section 5: 3x2 Feature Matrix + Deep Ink Ocean Privacy Banner -->
+    <section class="sec-white" aria-labelledby="sec-features">
+      <div class="wrap">
+        <div class="sec-hd">
+          <span class="eyebrow">功能一览</span>
+          <h2 id="sec-features">从每一次抬腕，到每一段恢复</h2>
+        </div>
+
+        <div class="feat6">
+          <article class="f-box">
+            <div class="f-ico teal" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg>
+            </div>
+            <h3>四档刻度与平时范围</h3>
+            <p>松弛、平稳、偏紧、过载四档分明，直观标出当前 HRV 落在你平时毫秒范围的哪个位置。</p>
+          </article>
+
+          <article class="f-box">
+            <div class="f-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 18l5-6 4 3 7-8"/><path d="M4 6h16"/></svg>
+            </div>
+            <h3>全天双曲线时间轴</h3>
+            <p>上方压力分曲线与下方 HRV 毫秒灰带上下联动，睡眠段、训练恢复段与快捷标签同轴回看。</p>
+          </article>
+
+          <article class="f-box">
+            <div class="f-ico amber" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="7" y="5" width="10" height="14" rx="3"/><circle cx="12" cy="12" r="2.5"/></svg>
+            </div>
+            <h3>爱宠表盘工坊</h3>
+            <p>相册选图本地离线抠图，同时适配 Apple Watch 全彩模块化表盘、单色着色表盘及 iPhone 桌面与锁屏小组件。</p>
+          </article>
+
+          <article class="f-box">
+            <div class="f-ico indigo" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M8 14v3M12 10v7M16 7v10"/></svg>
+            </div>
+            <h3>四维个人身体规律</h3>
+            <p>无需手写日记，自动对比工作日 vs 周末、睡眠不足 7 小时次日、运动后次日及偏紧读数上的高频标签。</p>
+          </article>
+
+          <article class="f-box">
+            <div class="f-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l2.5 2.5"/></svg>
+            </div>
+            <h3>Apple Watch 独立运行</h3>
+            <p>iPhone 不在身边时，手表端也可直接读取本机心跳序列独立评分与刷新表盘，内置配触感的 1 分钟慢呼吸练习。</p>
+          </article>
+
+          <article class="f-box">
+            <div class="f-ico teal" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3l7 4v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V7l7-4z"/></svg>
+            </div>
+            <h3>免费够用，Pro 透明可选</h3>
+            <p>日常状态监测、最近 7 天趋势、1 套可随时换照片的爱宠表盘与高压轻提醒永久免费；Pro 可选解锁 30/90 天长期趋势、规律卡与多套表盘样式（¥68/年 · ¥12/月 · ¥128 买断）。</p>
+          </article>
+        </div>
+
+        <!-- Section 5: Deep Ink Ocean Privacy Promise Banner -->
+        <div class="priv-banner" style="margin-top:54px">
+          <div class="pb-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg>
+          </div>
+          <h3>你的健康数据，只留在你的设备</h3>
+          <p>无需注册账号，无自有业务服务器。所有心跳序列计算与相册宠物抠图均在你的 iPhone 与 Apple Watch 本机离线完成，健康缓存不上传云端、不进入 iCloud，零广告与第三方统计 SDK。</p>
+          <a class="pb-link" href="privacy/index.html">查看完整隐私政策 →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Single-Column FAQ (<details> Accordion) -->
+    <section class="sec-sage" aria-labelledby="sec-faq">
+      <div class="wrap">
+        <div class="sec-hd">
+          <span class="eyebrow">常见问题</span>
+          <h2 id="sec-faq">你可能想知道</h2>
+        </div>
+
+        <div class="faq-stack">
+          <details class="fq-row" open>
+            <summary>
+              <span>为什么「过载」里的 HRV 数值和苹果「健康」App 显示的不一样？</span>
+              <span class="fq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="fq-a">
+              <p>两边使用的算法不同，数字不一样是正常的：本应用直接读取 Apple Watch 心跳序列计算<strong>逐拍差值均方根（RMSSD）</strong>，擅长捕捉副交感神经在短时间内的恢复与紧绷；苹果「健康」界面显示的是<strong>整段标准差（SDNN）</strong>。无需将两边数字直接相减，只需和你在本应用内的个人「平时范围」对照即可。</p>
+            </div>
+          </details>
+
+          <details class="fq-row">
+            <summary>
+              <span>刚安装好或今天显示“还没有读到数据”，怎么马上测出第一条？</span>
+              <span class="fq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="fq-a">
+              <p>Apple Watch 在后台通常每 1–2 小时在手腕安静时自动采样一次心跳序列，且昨天的旧读数不会跨天冒充今日状态。若想立即测出第一条：① 请先在 iPhone「设置 → 隐私与安全性 → 健康 → 过载」确认读取开关已全部开启；② 戴稳已解锁的手表保持静坐，打开手表自带「正念」App 完成 1 分钟「呼吸」，结束后回到「过载」下拉即可看到新读数。</p>
+            </div>
+          </details>
+
+          <details class="fq-row">
+            <summary>
+              <span>为什么跑步、游泳刚结束时不显示压力分，也不提示“过载”？</span>
+              <span class="fq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="fq-a">
+              <p>剧烈运动中和刚结束时交感神经自然活跃，HRV 偏低属于健康的生理消耗而非异常压力。「过载」会自动识别体能训练及训练后 30–120 分钟的恢复缓冲期，单独标记为<strong>「运动恢复中」</strong>，不打高分、不发提醒，也不会把这段恢复期混入你的静态平时基线。即使未开启体能训练，若读数前 15 分钟活动能量较高（如快走或爬楼），也会贴心标注「刚活动过」。</p>
+            </div>
+          </details>
+
+          <details class="fq-row">
+            <summary>
+              <span>这个分数测的是心理情绪焦虑，还是身体负荷？</span>
+              <span class="fq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="fq-a">
+              <p>分数评估的是<strong>身体自主神经系统的生理负荷</strong>（如熬夜少睡、连轴工作、咖啡因摄入、饮酒或身体疲惫带来的恢复下降），而非心理情绪测谎仪。<strong>重要声明：</strong>本应用展示的所有指标与规律仅供日常健康参考与生活方式管理，不属于医疗器械，不用于焦虑症、心脏疾病或任何医学病症的诊断、预防或治疗；如有身体不适，请咨询专业医生。</p>
+            </div>
+          </details>
+
+          <details class="fq-row">
+            <summary>
+              <span>需要一直把 iPhone 带在身边吗？支持哪些 Apple Watch 机型？</span>
+              <span class="fq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="fq-a">
+              <p>不需要。Apple Watch 端「过载」可独立读取手表本机采样到的心跳序列计算负荷分、刷新表盘复杂功能，并提供带手腕触感的 1 分钟慢呼吸练习。设备要求：iPhone 需运行 <strong>iOS 18.0</strong> 及以上版本；配对的 Apple Watch 需运行 <strong>watchOS 10.6</strong> 及以上版本（支持 Apple Watch Series 4、SE 及后续所有机型）。</p>
+            </div>
+          </details>
+
+          <details class="fq-row">
+            <summary>
+              <span>免费版包含哪些功能？「过载 Pro」如何收费与取消订阅？</span>
+              <span class="fq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="fq-a">
+              <p><strong>免费版永久够用：</strong>包含今日负荷评分与算法拆解、全天双曲线、最近 7 天趋势、1 套可随时更换照片的爱宠表盘、1 分钟慢呼吸练习与偏紧轻提醒。</p>
+              <p><strong>过载 Pro 透明可选：</strong>提供 ¥12/月、¥68/年 或 ¥128 永久买断三种方案，解锁 30/90 天长期趋势与昼夜基线走向、四维个人身体规律卡以及多套表盘样式。订阅可随时在 iPhone「设置 → Apple 账户 → 订阅」中取消自动续订；若从订阅改为永久买断，请记得手动取消旧自动续订以免重复扣费。</p>
+            </div>
+          </details>
+
+          <details class="fq-row">
+            <summary>
+              <span>我的健康数据和相册宠物照片会上传到服务器或 iCloud 吗？</span>
+              <span class="fq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="fq-a">
+              <p>绝不上传。「过载」无账号系统、无自有业务服务器，也不接入任何第三方统计或广告 SDK。所有健康计算与相册宠物主体抠图 100% 在本机离线完成；健康读数缓存文件已排除在系统云端备份之外（不进入 iCloud），抠出的宠物透明贴纸仅通过系统设备间直连通道同步给你自己配对的 Apple Watch。</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Full-Bleed Closing Brand Gradient CTA Band -->
+    <section class="cta-band" id="download" aria-labelledby="sec-download">
+      <h2 id="sec-download">下一次身体紧绷前，<br>先听见它的信号</h2>
+      <p>在 App Store 免费下载，戴上 Apple Watch 即可开始。</p>
+      <div class="cta-action">
+        <a class="store-badge-img" href="https://apps.apple.com/" target="_blank" rel="noopener noreferrer" aria-label="在 App Store 下载「过载」">
+          <img src="assets/app_store_badge.png" alt="App Store 下载" width="120" height="44">
+        </a>
+      </div>
+      <svg class="cta-wave" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 32 C300 4 580 58 880 24 S1100 10 1200 28 V60 H0Z" fill="#ffffff"/>
+      </svg>
+    </section>
+  </main>
+
+  <!-- Slim Dark Compliance Footer -->
+  <footer class="dark-foot">
+    <div class="dark-foot-inner">
+      <span>© 2026 过载 · 数据来自 Apple Watch，仅供日常健康参考，不用于医疗诊断或治疗</span>
+      <nav class="df-links" aria-label="页脚合规导航">
+        <a href="privacy/index.html">隐私政策</a>
+        <a href="support/index.html">技术支持</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">服务条款（EULA）↗</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>
